@@ -4,7 +4,7 @@ A comprehensive React.js frontend application for the  Parking Reservation Syste
 
 ## backend repository :  [https://github.com/asmaylmr117/Parking-Reservation-System-Backend]
 ##  Features
-
+![Project Screenshot](./Capture134.PNG)
 ### Core Functionality
 - **Gate Check-in System**: Visitor and subscriber parking reservations
 - **Checkpoint Management**: Employee-controlled checkout with rate calculations
